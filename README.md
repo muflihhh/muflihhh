@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=520&lines=Hello,+I'm+Muflichatur+Rofiah+👋;Junior+Web+Developer;Informatics+Student+@+UPN+Veteran+Jatim" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=520&lines=Hello%2C+I%27m+Muflichatur+Rofiah;Junior+Web+Developer;Informatics+Student+%40+UPN+Veteran+Jatim" alt="Typing SVG" />
 
 Based in Surabaya, Indonesia 📍
 
