@@ -1,34 +1,21 @@
-# Hi, I'm Muflichatur Rofiah 👋
+<div align="center">
 
-Informatics student at UPN "Veteran" Jawa Timur (Surabaya), focusing on machine learning and deep learning.
-My thesis: classifying work-from-home workers' concentration from temporal posture and eye features using LSTM.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" />
 
-## What I do
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=520&lines=Hello,+I'm+Muflichatur+Rofiah+👋;Junior+Web+Developer;Informatics+Student+@+UPN+Veteran+Jatim" alt="Typing SVG" />
 
-**Machine Learning & Deep Learning**
-- Tabular classification and clustering with scikit-learn
-- Image classification with CNN and SVM (digital image processing)
-- Sentiment analysis (NLP) and time-series forecasting
+Based in Surabaya, Indonesia 📍
 
-**Projects & Teamwork**
-- Machine learning part of DiabeSense, a diabetes risk screening app (Coding Camp 2026 capstone)
-- Independent Study at Dicoding (AI Engineer track)
+</div>
 
-## Tech stack
+## 💻 Tech Stack
 
-Python · TensorFlow/Keras · scikit-learn · pandas · NumPy · Google Colab · C · HTML/CSS
-<!-- TODO: tambahkan FastAPI, Docker, dst. hanya kalau kamu benar-benar memakainya -->
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,wordpress,python,tensorflow,c,figma,git,github&theme=dark" />
+</p>
 
-## Featured projects
+## 📫 Let's Connect
 
-| Project | Description |
-|---------|-------------|
-| [klasifikasi-tomat-svm](https://github.com/muflihhh/klasifikasi-tomat-svm) | Tomato ripeness classification using Otsu segmentation, color features, and SVM |
-| [dicoding-ml-submissions](https://github.com/muflihhh/dicoding-ml-submissions) | ML and deep learning submissions: clustering, sentiment analysis, CNN, time series |
-| [metode-numerik-c](https://github.com/muflihhh/metode-numerik-c) | Numerical methods in C: Gauss, Gauss-Jordan, Gauss-Seidel, bisection |
-| [Capstone-DiabeSense/AI-Engineer](https://github.com/Capstone-DiabeSense/AI-Engineer) | Team project: ML service for diabetes risk prediction (my part: model training) |
-
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/muflichatur-rofiah-420a141b1
-- Email: <!-- TODO: tulis emailmu kalau mau ditampilkan -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muflichatur-rofiah-420a141b1)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muflikhaturtofiah@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/muflichtrr._)
