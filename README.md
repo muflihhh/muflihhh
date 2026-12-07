@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:3B82F6&height=140&section=header&text=Muflichatur%20Rofiah&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Junior%20Web%20Developer&descSize=16&descAlignY=68" />
+<h1 align="center">Hi, I'm Muflichatur Rofiah 👋</h1>
+<h3 align="center">Junior Web Developer</h3>
 
 Informatics student @ UPN Veteran Jawa Timur · Surabaya, Indonesia 📍
 
