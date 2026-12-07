@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Muflichatur%20Rofiah&fontSize=42&animation=fadeIn&fontAlignY=38&desc=Junior%20Web%20Developer&descAlignY=58&descAlign=50" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:6C63FF,100:3B82F6&height=180&section=header&text=Muflichatur%20Rofiah&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Junior%20Web%20Developer&descSize=18&descAlignY=65" />
 
 Informatics student @ UPN Veteran Jawa Timur · Surabaya, Indonesia 📍
 
