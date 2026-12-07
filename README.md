@@ -1,7 +1,6 @@
 <div align="center">
 
-<h1 align="center">Hi, I'm Muflichatur Rofiah 👋</h1>
-<h3 align="center">Junior Web Developer</h3>
+<img src="header.svg" alt="Muflichatur Rofiah - Junior Web Developer" width="800" />
 
 Informatics student @ UPN Veteran Jawa Timur · Surabaya, Indonesia 📍
 
