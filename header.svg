@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" role="img" aria-label="Muflichatur Rofiah, Junior Web Developer">
   <defs>
     <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="700" y2="0">
-      <stop offset="0%" stop-color="#FF1F7A"/>
-      <stop offset="50%" stop-color="#8B2CF5"/>
-      <stop offset="100%" stop-color="#00C8FF"/>
+      <stop offset="0%" stop-color="#FF4D8D"/>
+      <stop offset="50%" stop-color="#FF8FA3"/>
+      <stop offset="100%" stop-color="#FFB88C"/>
     </linearGradient>
     <filter id="blur" x="-20%" y="-60%" width="140%" height="220%">
       <feGaussianBlur stdDeviation="14">
