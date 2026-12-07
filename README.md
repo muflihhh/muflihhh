@@ -1,18 +1,44 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Muflichatur%20Rofiah&fontSize=42&animation=fadeIn&fontAlignY=38&desc=Junior%20Web%20Developer&descAlignY=58&descAlign=50" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&height=50&lines=Hello%2C+I%27m+Muflichatur+Rofiah;Junior+Web+Developer;Informatics+Student+%40+UPN+Veteran+Jatim" alt="Typing SVG" />
-
-Based in Surabaya, Indonesia 📍
+Informatics student @ UPN Veteran Jawa Timur · Surabaya, Indonesia 📍
 
 </div>
 
+## 🚀 What I Do
+
+**🌐 Web Development**
+- Building and maintaining websites with HTML, CSS, and WordPress.
+- Updating pages and fixing layouts on live client websites.
+- Turning Figma designs into web pages.
+
+**🤖 AI & Data**
+- Training classification, clustering, and forecasting models with Python.
+- Building deep learning models with TensorFlow and Keras.
+- Contributing the machine learning part of a team capstone project.
+
 ## 💻 Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,wordpress,python,tensorflow,c,figma,git,github&theme=dark" />
-</p>
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+
+**CMS & Design**
+
+<img src="https://skillicons.dev/icons?i=wordpress,figma&theme=dark" />
+
+**Database**
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+
+**AI & Data**
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,pandas,numpy&theme=dark" />
+
+**Others**
+
+<img src="https://skillicons.dev/icons?i=c,git,github&theme=dark" />
 
 ## 📫 Let's Connect
 
